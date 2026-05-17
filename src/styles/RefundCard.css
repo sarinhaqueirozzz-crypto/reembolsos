@@ -1,0 +1,75 @@
+.refund-card {
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 24px;
+
+  margin-bottom: 20px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+
+  transition: 0.3s;
+}
+
+.refund-card:hover {
+  transform: translateY(-3px);
+}
+
+.card-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 16px;
+}
+
+.refund-card h3 {
+  font-size: 24px;
+
+  color: #0f172a;
+}
+
+.refund-card p {
+  color: #64748b;
+
+  margin-bottom: 8px;
+}
+
+.refund-card {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.proof-btn {
+  display: inline-block;
+
+  margin-top: 14px;
+
+  padding: 10px 16px;
+
+  border-radius: 12px;
+
+  background: #f1f5f9;
+
+  color: #0f172a;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  transition: 0.2s;
+}
+
+.proof-btn:hover {
+  background: #e2e8f0;
+
+  transform: scale(1.03);
+}
